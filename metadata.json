@@ -1,0 +1,8 @@
+{
+  "name": "Talande tangentbord",
+  "description": "Ett modernt, pedagogiskt och tillgängligt svenskt skrivverktyg med realtidsuppläsning av bokstavsljud, bokstavsnamn, ord och meningar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

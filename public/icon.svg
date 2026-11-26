@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0369A1" />
+  <rect x="64" y="64" width="384" height="384" rx="84" fill="#0284C7" fill-opacity="0.35" />
+  <!-- Speaker body -->
+  <path
+    d="M148 214H198L274 152C282 145.5 294 151.2 294 161.5V350.5C294 360.8 282 366.5 274 360L198 298H148C134.7 298 124 287.3 124 274V238C124 224.7 134.7 214 148 214Z"
+    fill="#FFFFFF"
+  />
+  <!-- Sound waves -->
+  <path
+    d="M332 204C348.5 218.5 358 236.5 358 256C358 275.5 348.5 293.5 332 308"
+    stroke="#FFFFFF"
+    stroke-width="26"
+    stroke-linecap="round"
+  />
+  <path
+    d="M368 164C396 188.5 412 220.5 412 256C412 291.5 396 323.5 368 348"
+    stroke="#BAE6FD"
+    stroke-width="26"
+    stroke-linecap="round"
+  />
+</svg>
